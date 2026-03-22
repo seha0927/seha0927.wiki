@@ -1,6 +1,8 @@
 # AI 디지털전환 2주차 과제
 
-## Activity 1. 첫 번째 테스트 - 요약 능력 비교하기 (ChatGPT, Claude, Gemini)
+## Activity 1
+
+. 첫 번째 테스트 - 요약 능력 비교하기 (ChatGPT, Claude, Gemini)
 
 ### ‘AI의 역사를 200자 이내로 요악해줘’에 대한 세 AI의 답변
  
@@ -102,7 +104,7 @@ print(f"1부터 10까지의 총합은 {total}입니다.")
 ## Actitity 4. 네 번째 테스트 - 이미지 분석 능력 확인하기 (ChatGPT, Claude, Gemini)
 
 ### ‘이 이미지(또는 문서)를 설명해줘’ 에 대한 세 AI의 답변
-![poster](./DSCF5574.jpeg)
+![DSCF5574](https://github.com/user-attachments/assets/d127402a-f70a-4298-adff-0e4c3f9eaec4)
 
 1. ChatGPT
 >잔잔한 물 위를 두 마리의 오리가 헤엄치고 있는 장면이다. 해가 낮게 깔린 시간대라 물결 위에 따뜻한 금빛 반사가 퍼져 있고, 오리들은 실루엣처럼 어둡게 드러난다. 빛이 물결에 부딪히며 반짝이는 부분과 어두운 부분이 대비를 이루면서, 전체적으로 차분하면서도 감성적인 분위기가 강하다.
