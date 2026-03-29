@@ -6,7 +6,7 @@
 
 <img width="619" height="747" alt="image" src="https://github.com/user-attachments/assets/e46319a6-1427-4ace-b6b1-654fcdc1302b" />
 
-## Activity 2 - 모델 학습
+## Activity 2 - 포켓몬 모델 학습
 
 - AI가 학습하여 색상/형태/패턴을 찾도록 하기
 
