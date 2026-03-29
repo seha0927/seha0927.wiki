@@ -1,6 +1,6 @@
 # AI 디지털전환 3주차 과제
 
-## :paperclip: Activity 1 - 이미지 학습
+## Activity 1 - 이미지 학습
 
 - Teachable Machine 이미지 프로젝트에서 각 타입별 이미지 학습시키기 (불/물/풀 타입, 각 15장)
 
