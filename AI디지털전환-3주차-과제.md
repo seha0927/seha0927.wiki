@@ -1,8 +1,6 @@
 # AI 디지털전환 3주차 과제
 
-## Activity 1
-
-. Teachable Machine 이미지 프로젝트에서 각 타입별 이미지 학습시키기 (불/물/풀 타입, 각 15장)
+## Activity 1 - Teachable Machine 이미지 프로젝트에서 각 타입별 이미지 학습시키기 (불/물/풀 타입, 각 15장)
 
 <img width="619" height="747" alt="image" src="https://github.com/user-attachments/assets/e46319a6-1427-4ace-b6b1-654fcdc1302b" />
 
