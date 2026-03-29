@@ -12,3 +12,12 @@
 
 <img width="236" height="193" alt="image" src="https://github.com/user-attachments/assets/bdadc20d-cbde-4a83-b1c3-6c784e35bfdd" />
 
+## Activity 3 - AI 테스트
+
+- 학습에 사용하지 않은 새로운 포켓몬 이미지 업로드
+- 각각의 정확도(%) 확인
+
+<img width="1217" height="880" alt="image" src="https://github.com/user-attachments/assets/34872a6e-a353-416a-ad09-cff95939efaf" />
+
+
+
