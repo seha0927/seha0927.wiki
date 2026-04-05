@@ -5,16 +5,24 @@
 ### 영어와 한국어의 토큰 수  차이
 1. 한국어
 <img width="703" height="437" alt="image" src="https://github.com/user-attachments/assets/faba2a7f-283c-4e68-a5c7-2b07947ac1d3" />
+
+
 2. 영어
 <img width="700" height="438" alt="image" src="https://github.com/user-attachments/assets/7bacc725-db4c-4936-a3af-79e81dc36377" />
+
+
 3. 결과 분석
 
 
 ### 이모지, 숫자, 특수문자의 토큰화
 1. 이모지
 <img width="700" height="436" alt="image" src="https://github.com/user-attachments/assets/7c4909a6-15e8-4f5e-863d-613bb03f84e4" />
+
+
 2. 숫자
 <img width="699" height="427" alt="image" src="https://github.com/user-attachments/assets/fd55f06b-01d5-4e01-b3af-45a240b687b2" />
+
+
 3. 특수문자
 <img width="706" height="433" alt="image" src="https://github.com/user-attachments/assets/8d8639c5-0944-4cd4-af95-7b23d0cbfe9c" />
 
