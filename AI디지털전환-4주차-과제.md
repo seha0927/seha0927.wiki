@@ -4,11 +4,11 @@
 
 ### 영어와 한국어의 토큰 수  차이
 1. 한국어
-<img width="703" height="437" alt="image" src="https://github.com/user-attachments/assets/faba2a7f-283c-4e68-a5c7-2b07947ac1d3" />
+<img width="708" height="438" alt="image" src="https://github.com/user-attachments/assets/3571b170-0eff-424c-8e91-1d552a30dc14" />
 
 
 2. 영어
-<img width="700" height="438" alt="image" src="https://github.com/user-attachments/assets/7bacc725-db4c-4936-a3af-79e81dc36377" />
+<img width="704" height="456" alt="image" src="https://github.com/user-attachments/assets/8e289c4b-a4eb-438f-a89a-77070c56ce68" />
 
 
 3. 결과 분석
