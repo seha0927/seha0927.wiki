@@ -6,12 +6,24 @@
 1. 한국어
 <img width="708" height="438" alt="image" src="https://github.com/user-attachments/assets/3571b170-0eff-424c-8e91-1d552a30dc14" />
 
+- **글자 수 (Characters) : 9자 (공백 포함)**
+- **토큰 수 (Tokens) : 6개**
 
 2. 영어
 <img width="704" height="456" alt="image" src="https://github.com/user-attachments/assets/8e289c4b-a4eb-438f-a89a-77070c56ce68" />
 
+- **글자 수 (Characters) : 17자 (공백 포함)**
+- **토큰 수 (Tokens) : 5개**
 
 3. 결과 분석
+
+|항목|한국어"집에 가고 싶어요"|영어 '"I want to go home"|
+|------------|---------|---------|
+|글자 수 (Characters)|9자 (공백 포함)|17자 (공백 포함)|
+|토큰 수 (Tokens)|6개|5개|
+|효율성 (자차당 토큰)|약 1.5자당 1토큰|약 3.4자당 1토큰|
+
+- **역설적인 결과 : 영어는 한국어보다 글자 수가 약 1.9배 더 많지만, 생성된 토큰 수는 오히려 더 적다. 즉 LLM(거대언어모델) 입장에서는 영어가 한국어보다 훨씬 '경제적인' 언어이다.**
 
 
 ### 이모지, 숫자, 특수문자의 토큰화
