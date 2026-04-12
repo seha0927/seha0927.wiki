@@ -882,9 +882,18 @@ else:
 >
 >필요하면 “업그레이드 버전 만들어줘”라고 말해줘 👍
 
-2. 
+2. Step 2 (코드 리뷰/설명)<br>
+다음 코드가 무엇을 하는지 한 줄씩 초보자 눈높이에서 설명해줘.
 A. 
 ![IMG_8274](https://github.com/user-attachments/assets/4068a6d3-005d-495f-a17f-fea0a826bedf)
 
 ![IMG_8275](https://github.com/user-attachments/assets/ae5e029a-b244-4629-8f98-10ebbfd23cfe)
 ![IMG_8276](https://github.com/user-attachments/assets/f22a7ab3-a7c2-4c4c-af02-8eed5a25c06d)
+
+3. 
+![IMG_8277](https://github.com/user-attachments/assets/ccaa00c8-8824-4be5-9cc0-08bfb097c5b9)
+![IMG_8278](https://github.com/user-attachments/assets/0c82adee-9289-4176-92b9-c777eb926fb0)
+![IMG_8279](https://github.com/user-attachments/assets/faa0ff5b-6081-4fd4-9761-c6b9935fa600)
+![IMG_8280](https://github.com/user-attachments/assets/4a82ee41-3896-4f87-93c4-0f902fd3a477)
+
+
