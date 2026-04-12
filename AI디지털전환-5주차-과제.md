@@ -890,7 +890,10 @@ A.
 ![IMG_8275](https://github.com/user-attachments/assets/ae5e029a-b244-4629-8f98-10ebbfd23cfe)
 ![IMG_8276](https://github.com/user-attachments/assets/f22a7ab3-a7c2-4c4c-af02-8eed5a25c06d)
 
-3. 
+3. Step 3 (에러 디버깅)<br>
+코드에서 에러가 발생해요.
+원인과 해결 방법 알려줘.
+A.
 ![IMG_8277](https://github.com/user-attachments/assets/ccaa00c8-8824-4be5-9cc0-08bfb097c5b9)
 ![IMG_8278](https://github.com/user-attachments/assets/0c82adee-9289-4176-92b9-c777eb926fb0)
 ![IMG_8279](https://github.com/user-attachments/assets/faa0ff5b-6081-4fd4-9761-c6b9935fa600)
