@@ -38,7 +38,7 @@ IT학부 공부에 Claude를 잘 활용하시길 바랍니다! 코딩, 과제, �
 
 # Activity 2 - 긴 문서 완벽하게 요약하기
 
-## 1. 프롬포트 입력
+## 1. 프롬프트 입력
 [미디어콘텐츠기획&현황분석.pdf](https://github.com/user-attachments/files/26867696/default.pdf)
 
 이 문서를 완벽히 분석해 주세요
@@ -181,7 +181,7 @@ Mission → Vision → SWOT → 전략의 틀이 너무 공식화되면,
 
 # Activity 3 -  조건이 부여된 복잡한 코드 생성
 
-## 1. 프롬포트 입력
+## 1. 프롬프트 입력
 1. Requirements Brief
 
 프로젝트 목표 : Python으로 할 일 관리 프로그램 ( TO - Do List ) 만들기
