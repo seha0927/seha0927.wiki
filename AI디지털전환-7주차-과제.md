@@ -671,7 +671,7 @@ Google은 Gemini 3.0을 출시하며 주요 벤치마크 1위를 차지했습니
 • 세 모델 모두 답변 내에 직접적인 외부 기사 링크나 공식 문서 등의 출처를 명확히 표기하지는 않았으나, Gemini는 현재 구글 생태계의 기능을 구체적으로 언급함으로써 신뢰도를 높였다.<br>
 
 # Activity 5 - 중간고사 대비 과제
-https://github.com/seha0927/seha0927.wiki.git
+https://github.com/seha0927/seha0927/wiki/%EC%A4%91%EA%B0%84%EA%B3%A0%EC%82%AC-%EB%8C%80%EB%B9%84-%EA%B3%BC%EC%A0%9C
 
 
 
